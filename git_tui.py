@@ -10,7 +10,7 @@ Features:
 - Push to the configured remote (origin by default)
 
 Usage:
-    python git_tui.py [path]
+    python git_tui.py 
 
 If no path is given, the current working directory is used.
 
